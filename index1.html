@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weronika Nowak | Business & Management Portfolio</title>
+    <meta name="description" content="Portfolio of Weronika Nowak - International Business & Management Student.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#38bdf8',   // Electric Blue (Tech/Crypto accent)
+                            DEFAULT: '#0f172a', // Deep Navy (Business Trust)
+                            dark: '#020617',    // Almost Black
+                            accent: '#0ea5e9',  // Vivid Blue for buttons
+                        },
+                        neutral: {
+                            50: '#f8fafc',      // Cool gray background
+                            100: '#f1f5f9',
+                            900: '#0f172a',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Glassmorphism for Navbar */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+        /* Entrance Animation */
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-neutral-50 text-neutral-900 font-sans antialiased selection:bg-brand-light selection:text-brand-dark">
+
+    <nav class="fixed w-full top-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#" class="font-serif text-2xl font-bold text-brand tracking-tight hover:opacity-80 transition">
+                    WN<span class="text-brand-light">.</span>
+                </a>
+
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-brand-accent transition relative group">
+                        About Me
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-accent transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#experience" class="text-sm font-medium text-gray-600 hover:text-brand-accent transition relative group">
+                        Experience
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-accent transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#education" class="text-sm font-medium text-gray-600 hover:text-brand-accent transition relative group">
+                        Education
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-brand-accent transition-all group-hover:w-full"></span>
+                    </a>
+                    <a href="#contact" class="px-5 py-2.5 bg-brand text-white text-sm font-medium rounded-full hover:bg-brand-dark transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                        Contact Me
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button class="text-gray-600 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-40 overflow-hidden">
+        <div class="max-w-4xl mx-auto px-6 lg:px-8 relative z-10 text-center">
+            
+            <p class="text-brand-accent font-semibold tracking-widest uppercase text-xs md:text-sm mb-6 animate-fade-in-up">International Business & Management</p>
+            
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-brand-dark leading-tight mb-8 animate-fade-in-up" style="animation-delay: 0.1s">
+                Weronika Nowak
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-600 mb-12 leading-relaxed font-light max-w-2xl mx-auto animate-fade-in-up" style="animation-delay: 0.2s">
+                Management Student with a focus on global markets. <br class="hidden md:block" />
+                Combining analytical precision with strategic thinking.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up" style="animation-delay: 0.3s">
+                <a href="#contact" class="inline-flex justify-center items-center px-10 py-4 bg-brand text-white rounded-full font-medium shadow-lg shadow-brand/20 hover:shadow-xl hover:shadow-brand/30 hover:-translate-y-1 transition-all duration-300">
+                    Hire Me
+                </a>
+                <a href="#experience" class="inline-flex justify-center items-center px-10 py-4 bg-white text-brand border border-gray-200 rounded-full font-medium shadow-sm hover:bg-gray-50 transition-all duration-300">
+                    View Experience
+                </a>
+            </div>
+        </div>
+        
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 -z-10 opacity-10">
+             <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-[800px] h-[800px] text-brand-light fill-current blur-3xl">
+                <circle cx="100" cy="100" r="50" />
+            </svg>
+        </div>
+    </header>
+
+    <section class="py-20 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl hover:bg-neutral-50 transition-all group border border-transparent hover:border-gray-100">
+                    <div class="w-14 h-14 bg-brand/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand group-hover:text-white transition-colors text-brand">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 text-brand-dark">Adaptability</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Rapid learner capable of navigating complex environments. My academic pivot demonstrates resilience and flexibility.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl hover:bg-neutral-50 transition-all group border border-transparent hover:border-gray-100">
+                    <div class="w-14 h-14 bg-brand/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand group-hover:text-white transition-colors text-brand">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 text-brand-dark">Collaboration</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Proven track record in team environments (ARKET, PZU, Enactus), facilitating effective communication.</p>
+                </div>
+                <div class="flex flex-col items-center text-center p-6 rounded-2xl hover:bg-neutral-50 transition-all group border border-transparent hover:border-gray-100">
+                    <div class="w-14 h-14 bg-brand/5 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand group-hover:text-white transition-colors text-brand">
+                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-3 text-brand-dark">Analytical Organization</h3>
+                    <p class="text-gray-600 leading-relaxed text-sm">Goal-oriented mindset with a strong focus on data accuracy and efficient workflow management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-brand-dark text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-light opacity-10 blur-3xl rounded-full transform translate-x-1/2 -translate-y-1/2"></div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="font-serif text-3xl md:text-4xl font-bold mb-8">About Me</h2>
+            <p class="text-lg md:text-xl leading-relaxed text-gray-300 font-light">
+                "I have experience in client relations and team collaboration. I learn rapidly, organize my work efficiently, and am eager to tackle complex challenges. I am seeking professional development opportunities within the <strong>international business, finance, or fintech sectors</strong>. I am driven to work in dynamic environments that foster growth, innovation, and global cooperation."
+            </p>
+            
+            <div class="mt-12 flex justify-center gap-4 flex-wrap">
+                <span class="px-5 py-2 border border-gray-700 rounded-full text-sm text-gray-300 hover:border-brand-light hover:text-white transition cursor-default">Global Markets</span>
+                <span class="px-5 py-2 border border-gray-700 rounded-full text-sm text-gray-300 hover:border-brand-light hover:text-white transition cursor-default">Foreign Languages</span>
+                <span class="px-5 py-2 border border-gray-700 rounded-full text-sm text-gray-300 hover:border-brand-light hover:text-white transition cursor-default">Technology</span>
+                <span class="px-5 py-2 border border-gray-700 rounded-full text-sm text-gray-300 hover:border-brand-light hover:text-white transition cursor-default">Travel</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-24 bg-neutral-50">
+        <div class="max-w-5xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-brand-accent text-sm font-bold tracking-widest uppercase">Career Path</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-neutral-900 mt-3">Professional Experience</h2>
+            </div>
+
+            <div class="space-y-12">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex flex-col md:flex-row justify-between md:items-start mb-4">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-brand-dark">Sales Advisor</h3>
+                            <p class="text-brand-accent font-medium">ARKET</p>
+                        </div>
+                        <span class="text-gray-500 text-sm mt-2 md:mt-0 bg-gray-100 px-3 py-1 rounded-full">August 2024 - Present</span>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4 ml-2">
+                        <li>Customer service and advisory in both Polish and English.</li>
+                        <li>Handling financial transactions, visual merchandising, and brand standards.</li>
+                        <li>Collaborative problem-solving in a fast-paced retail environment.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="flex flex-col md:flex-row justify-between md:items-start mb-4">
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-brand-dark">Assistance Coordinator</h3>
+                            <p class="text-brand-accent font-medium">PZU Group</p>
+                        </div>
+                        <span class="text-gray-500 text-sm mt-2 md:mt-0 bg-gray-100 px-3 py-1 rounded-full">September 2023 - February 2024</span>
+                    </div>
+                    <ul class="list-disc list-inside text-gray-600 space-y-2 mt-4 ml-2">
+                        <li>Managing incoming emergency calls and organizing logistics.</li>
+                        <li>Data entry and operations management within the assistance team.</li>
+                        <li>Maintaining high performance under pressure and strict time constraints.</li>
+                    </ul>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow border-l-4 border-l-brand">
+                    <div class="flex flex-col md:flex-row justify-between md:items-start mb-4">
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-brand-dark">Barter Exchanges (Project Member)</h3>
+                            <p class="text-brand-accent font-medium">Enactus PW</p>
+                        </div>
+                        <span class="text-gray-500 text-sm mt-2 md:mt-0 bg-gray-100 px-3 py-1 rounded-full">October 2022 - 2023</span>
+                    </div>
+                    <p class="text-gray-600 mt-4">Developing negotiation, teamwork, and communication skills within a student business organization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark mb-10 border-b pb-4 border-gray-200">Education</h2>
+                    <div class="space-y-8 relative border-l border-gray-200 ml-3 pl-8">
+                        
+                        <div class="relative">
+                            <span class="absolute -left-[41px] top-1 h-5 w-5 rounded-full border-4 border-white bg-brand"></span>
+                            <h4 class="font-bold text-lg text-gray-900">Uniwersytet Civitas</h4>
+                            <p class="text-brand-accent font-medium">Management & International Business</p>
+                            <span class="text-sm text-gray-500">2023 - Present</span>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -left-[41px] top-1 h-5 w-5 rounded-full border-4 border-white bg-gray-300"></span>
+                            <h4 class="font-bold text-lg text-gray-900">Warsaw University of Technology</h4>
+                            <p class="text-gray-600">Materials Science & Engineering</p>
+                            <span class="text-sm text-gray-500">1st year completed (Change of major)</span>
+                        </div>
+
+                        <div class="relative">
+                            <span class="absolute -left-[41px] top-1 h-5 w-5 rounded-full border-4 border-white bg-gray-300"></span>
+                            <h4 class="font-bold text-lg text-gray-900">Tadeusz Kościuszko High School No. 1</h4>
+                            <p class="text-gray-600">Profile: Biology & Chemistry</p>
+                            <span class="text-sm text-gray-500">2019 - 2022</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="font-serif text-3xl font-bold text-brand-dark mb-10 border-b pb-4 border-gray-200">Skills</h2>
+                    
+                    <div class="mb-8">
+                        <h4 class="font-bold text-sm uppercase tracking-wide text-gray-500 mb-4">Languages</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1"><span class="text-gray-800">Polish</span> <span class="text-gray-500">Native</span></div>
+                                <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-brand h-2 rounded-full" style="width: 100%"></div></div>
+                            </div>
+                            
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1"><span class="text-gray-800">English</span> <span class="text-brand-accent">C1 (Advanced)</span></div>
+                                <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-brand h-2 rounded-full" style="width: 90%"></div></div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1"><span class="text-gray-800">French</span> <span class="text-gray-500">B1 (Intermediate)</span></div>
+                                <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-brand/60 h-2 rounded-full" style="width: 50%"></div></div>
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between text-sm font-medium mb-1"><span class="text-gray-800">Turkish</span> <span class="text-gray-500">A2 (Elementary)</span></div>
+                                <div class="w-full bg-gray-100 rounded-full h-2"><div class="bg-brand/30 h-2 rounded-full" style="width: 30%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-8">
+                        <h4 class="font-bold text-sm uppercase tracking-wide text-gray-500 mb-4">Tools & Software</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded text-sm font-medium">MS Office</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded text-sm font-medium">Excel (Intermediate)</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded text-sm font-medium">Canva</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 rounded text-sm font-medium">Miro</span>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-sm uppercase tracking-wide text-gray-500 mb-4">Certificates</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                                <span class="text-sm text-gray-700"><strong>MS Excel Intermediate</strong>, MACROMIND (2025)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-brand-accent mr-2 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>
+                                <span class="text-sm text-gray-700"><strong>Internet Marketing</strong> (Advanced Level I), PARP (2024)</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-brand-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-gray-800 pb-12 mb-12">
+                <div>
+                    <h2 class="font-serif text-4xl font-bold mb-4">Let's build the future.</h2>
+                    <p class="text-gray-400">Ready to bring ambition to your business?</p>
+                </div>
+                <div class="mt-8 md:mt-0">
+                    <a href="mailto:weronika.nowak00@icloud.com" class="inline-block px-8 py-4 bg-brand-light text-brand-dark font-bold rounded-full hover:bg-white transition shadow-lg shadow-brand-light/20">
+                        Send Me an Email
+                    </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-sm text-gray-400">
+                <div>
+                    <p class="text-white font-bold mb-2">Contact</p>
+                    <p><a href="mailto:weronika.nowak00@icloud.com" class="hover:text-white transition">weronika.nowak00@icloud.com</a></p>
+                    <p>+48 690 358 317</p>
+                </div>
+                <div>
+                    <p class="text-white font-bold mb-2">Location</p>
+                    <p>Warsaw, Poland</p>
+                </div>
+                <div>
+                    <p class="text-white font-bold mb-2">Social Media</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-white transition">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-gray-800 text-center text-xs text-gray-600">
+                &copy; 2025 Weronika Nowak. All rights reserved. Designed with Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
